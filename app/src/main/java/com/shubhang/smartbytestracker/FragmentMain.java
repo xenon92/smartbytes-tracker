@@ -7,11 +7,8 @@ import android.view.View;
 import android.view.ViewGroup;
 
 
-
-
 /**
  * @author Shubhang
- *
  */
 public class FragmentMain extends Fragment {
 
