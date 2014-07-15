@@ -1,6 +1,3 @@
-/**
- * 
- */
 package com.shubhang.smartbytestracker;
 
 import android.os.Bundle;
@@ -18,18 +15,9 @@ import android.view.ViewGroup;
  */
 public class FragmentMain extends Fragment {
 
-	
-	public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+    public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
         // Inflate the layout for this fragment
-		
-		
-		View rootView = inflater.inflate(R.layout.fragment_main, container, false);
-		
+        View rootView = inflater.inflate(R.layout.fragment_main, container, false);
         return rootView;
-      
+    }
 }
-	
-		
-	}
-	
-//}
