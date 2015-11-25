@@ -5,9 +5,11 @@ import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.graphics.PorterDuff;
+import android.graphics.drawable.ColorDrawable;
 import android.net.ConnectivityManager;
 import android.net.NetworkInfo;
 import android.os.AsyncTask;
+import android.os.Build;
 import android.os.Bundle;
 import android.support.v4.app.Fragment;
 import android.support.v4.app.FragmentActivity;
@@ -17,6 +19,8 @@ import android.support.v4.view.ViewPager;
 import android.util.Log;
 import android.view.Menu;
 import android.view.MenuItem;
+import android.view.Window;
+import android.view.WindowManager;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
@@ -82,6 +86,7 @@ public class MainActivity extends FragmentActivity {
         mViewPager = (ViewPager) findViewById(R.id.pager);
         mViewPager.setAdapter(mSectionsPagerAdapter);
 
+        setActionBarColor();
         // setAppVersionName();
 
 
@@ -129,6 +134,12 @@ public class MainActivity extends FragmentActivity {
             sVersionName = null;
             mVersionNameTextView.setText(getString(R.string.unable_to_find_version));
         }
+    }
+
+    private void setActionBarColor() {
+        // Set action bar color to RED
+        int mColorRed = getResources().getColor(android.R.color.holo_red_dark);
+        getActionBar().setBackgroundDrawable(new ColorDrawable(mColorRed));
     }
 
 
